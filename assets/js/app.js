@@ -385,9 +385,6 @@
     document.querySelectorAll(".filter-chip").forEach(chip => {
       chip.addEventListener("click", () => {
         const nextFilter = chip.getAttribute("data-filter");
-        if (nextFilter !== "all") {
-          placesExpanded = true;
-        }
         setMapFilter(nextFilter);
       });
     });
@@ -807,5 +804,12 @@
   document.addEventListener("DOMContentLoaded", () => {
     setupModalShell();
     renderApp();
+  });
+
+  window.addEventListener("pageshow", () => {
+    if (placesExpanded) {
+      placesExpanded = false;
+      syncPlacesToggleUI();
+    }
   });
 })();
