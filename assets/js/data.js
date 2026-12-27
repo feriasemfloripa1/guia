@@ -4,7 +4,7 @@
    COMO ATUALIZAR PARA v1.2, v1.3, etc.:
    Basta editar os campos marcados com "PENDING" abaixo (Wi-Fi, Portão,
    Jacuzzi, Sinuca) e trocar `pending: true` para `pending: false`.
-   Tudo o que estiver em SHARED vale automaticamente para Casa 1 e Casa 4.
+   Tudo o que estiver em SHARED vale automaticamente para Casa 1 e Casa 5.
    ========================================================================== */
 
 window.GUIDE_DATA = {
@@ -259,9 +259,9 @@ window.GUIDE_DATA = {
   },
 
   houses: {
-    "casa-4": {
-      id: "casa-4",
-      unitNumber: "Casa 4",
+    "casa-5": {
+      id: "casa-5",
+      unitNumber: "Casa 5",
       airbnbCode: "S5",
       hasJacuzzi: true,
       hasPoolTable: true,
@@ -269,9 +269,9 @@ window.GUIDE_DATA = {
       otherHouseHref: "../casa-1/index.html",
       otherHouseName: { pt: "Ver guia da Casa 1", es: "Ver guía de la Casa 1", en: "View Casa 1 guide" },
       title: {
-        pt: "Casa 4",
-        es: "Casa 4",
-        en: "Casa 4"
+        pt: "Casa 5",
+        es: "Casa 5",
+        en: "Casa 5"
       },
       subtitle: {
         pt: "Duplex 3 dormitórios · Até 8 hóspedes",
@@ -284,9 +284,9 @@ window.GUIDE_DATA = {
         password: "floripa01"
       },
       parkingSpot: {
-        pt: "<strong>1 vaga coberta disponível</strong> — a vaga da <strong>Casa 4 é a primeira vaga</strong> do estacionamento.",
-        es: "<strong>1 cochera cubierta disponible</strong> — el lugar de la <strong>Casa 4 es la primera plaza</strong> del estacionamiento.",
-        en: "<strong>1 covered parking spot included</strong> — <strong>Casa 4's spot is the first space</strong> in the parking area."
+        pt: "<strong>1 vaga coberta disponível</strong> — a vaga da <strong>Casa 5 é a primeira vaga</strong> do estacionamento.",
+        es: "<strong>1 cochera cubierta disponible</strong> — el lugar de la <strong>Casa 5 es la primera plaza</strong> del estacionamiento.",
+        en: "<strong>1 covered parking spot included</strong> — <strong>Casa 5's spot is the first space</strong> in the parking area."
       },
       parkingGateNote: {
         pt: "Você conta com <strong>2 conjuntos</strong> contendo a <strong>chave da casa</strong> e o <strong>controle remoto do portão</strong> da sua vaga coberta (<strong>primeira vaga</strong> do estacionamento).",
@@ -314,7 +314,7 @@ window.GUIDE_DATA = {
         { src: "../assets/images/09-cozinha.webp", cap: { pt: "Cozinha completa", es: "Cocina totalmente equipada", en: "Fully equipped kitchen" } },
         { src: "../assets/images/15-cozinha-bancada.webp", cap: { pt: "Bancada americana", es: "Barra desayunadora", en: "Kitchen breakfast bar" } },
         { src: "../assets/images/02-quarto-1.webp", cap: { pt: "Suíte com ar-condicionado", es: "Suite con aire acondicionado", en: "Air-conditioned master bedroom" } },
-        { src: "../assets/images/05-fachada.webp", cap: { pt: "Fachada da Casa 4", es: "Fachada de la Casa 4", en: "Casa 4 exterior" } }
+        { src: "../assets/images/05-fachada.webp", cap: { pt: "Fachada da Casa 5", es: "Fachada de la Casa 5", en: "Casa 5 exterior" } }
       ]
     },
 
@@ -325,8 +325,8 @@ window.GUIDE_DATA = {
       hasJacuzzi: false,
       hasPoolTable: false,
       heroImage: "../assets/images/08-sala-tv.webp",
-      otherHouseHref: "../casa-4/index.html",
-      otherHouseName: { pt: "Ver guia da Casa 4", es: "Ver guía de la Casa 4", en: "View Casa 4 guide" },
+      otherHouseHref: "../casa-5/index.html",
+      otherHouseName: { pt: "Ver guia da Casa 5", es: "Ver guía de la Casa 5", en: "View Casa 5 guide" },
       title: {
         pt: "Casa 1",
         es: "Casa 1",

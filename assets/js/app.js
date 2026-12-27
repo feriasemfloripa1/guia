@@ -9,8 +9,8 @@
   const DATA = window.GUIDE_DATA;
   if (!DATA) return;
 
-  const houseId = document.body.getAttribute("data-house") || "casa-4";
-  const house = DATA.houses[houseId] || DATA.houses["casa-4"];
+  const houseId = document.body.getAttribute("data-house") || "casa-5";
+  const house = DATA.houses[houseId] || DATA.houses["casa-5"];
   const shared = DATA.shared;
 
   // Estado da aplicação
